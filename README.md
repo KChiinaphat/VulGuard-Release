@@ -1,4 +1,4 @@
-# 🔐 CS Project Vul
+# 🔐 VulGuard is Release
 
 Web Vulnerability Scanner Application  
 พัฒนาเพื่อใช้ตรวจสอบช่องโหว่ของเว็บไซต์แบบเบื้องต้น
@@ -7,7 +7,7 @@ Web Vulnerability Scanner Application
 
 ## 🔽 Download
 👉 ดาวน์โหลดโปรแกรมได้ที่:
-https://github.com/KChiinaphat/CS_Project-Release/releases/tag/v1.0.0
+https://github.com/KChiinaphat/VulGuard-Release/releases/tag/v1.0.0
 
 ---
 
@@ -31,6 +31,7 @@ https://github.com/KChiinaphat/CS_Project-Release/releases/tag/v1.0.0
    - Full Scan
 7. กด Start Scan
 8. ดูผลลัพธ์ใน Dashboard
+9. สามารถ export ผลเเสกนได้ทีหน้า Report 
 
 ---
 
@@ -51,4 +52,5 @@ https://github.com/KChiinaphat/CS_Project-Release/releases/tag/v1.0.0
 ---
 
 ## 👨‍💻 Developed by
-CS Project (Cybersecurity)
+Chinnaphat (Cs-student)
+Phurin  (Cs-student)
