@@ -22,16 +22,15 @@ https://github.com/KChiinaphat/VulGuard-Release/releases/tag/v1.0.0
 
 ## 💻 วิธีใช้งาน
 1. ดาวน์โหลดไฟล์จากหน้า Releases
-2. แตกไฟล์ (.zip)
-3. เปิดไฟล์ติดตั้ง (Setup.exe)
-4. เปิดโปรแกรม
-5. กรอก URL เว็บไซต์เป้าหมาย
-6. เลือกประเภทการสแกน:
+2. เปิดไฟล์ติดตั้ง (Setup.exe)
+3. เปิดโปรแกรม
+4. กรอก URL เว็บไซต์เป้าหมาย
+5. เลือกประเภทการสแกน:
    - Port Scan
    - Full Scan
-7. กด Start Scan
-8. ดูผลลัพธ์ใน Dashboard
-9. สามารถ export ผลเเสกนได้ทีหน้า Report 
+6. กด Start Scan
+7. ดูผลลัพธ์ใน Dashboard
+8. สามารถ export ผลเเสกนได้ทีหน้า Report 
 
 ---
 
